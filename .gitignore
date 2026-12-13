@@ -25,3 +25,8 @@ Thumbs.db
 
 # IDE settings
 .vscode/
+# Generated experiment outputs
+*_results.html
+first_action_potential.html
+stimulus_comparison.html
+duration_comparison.html
